@@ -27,7 +27,7 @@
 | **PCM · Manutenção** | Ordens de Serviço (`OS`), Controle de Horímetros, Preventivas, MTBF, MTTR e Criticidade ABC |
 | **Controladoria & Financeiro** | Fluxo de Caixa ±90 dias, Lançamentos, Extrato e DRE por Centro de Custo (Capex/Opex/EAC) |
 | **Auditoria & Compliance** | Trilhas de Evidências (NBR 6118, RDC-50, CAR, SAP MM/CO, LGPD, BDI e Fiscal) |
-| **Jurídico & Legal Ops (`juridico-open`)** | Adaptação exclusiva de [`criptogus/juridico-open`](https://github.com/criptogus/juridico-open) (MIT · `ctresb/leis`): pesquisa legislativa com `path`/`commit`/`SHA-256`, 9 skills jurídicas, LGPD, Licitações 14.133, contratos, prazos e conector MCP read-only |
+| **Jurídico & Legal Ops (`FFive Lex`)** | Motor proprietário **FFive Lex** isolado no servidor: pesquisa legislativa com `path`/`commit`/`SHA-256`, 9 skills jurídicas, LGPD, Licitações 14.133, contratos, prazos e conector MCP read-only |
 | **Documentação & Filtros** | Busca instantânea, Filtros Combinados Multi-Área, Pareceres Versionados e Export CSV/JSON |
 | **Gestão Corporativa & PMO** | Portfólio, Equipes, FFive Intelligence (IA contextual), CRM FFive Flux e Painel Super-Admin |
 
