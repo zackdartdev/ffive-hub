@@ -14,7 +14,7 @@
 > **Sua empresa ainda usa Excel? Isso ficou no passado.**
 > Por aqui, traduzimos planilhas pesadas de obra, orçamento SINAPI/BDI, safra, PCP/PCM ou controladoria em uma **solução personalizada e interativa**, gerando painéis executivos, filtros cruzados em tempo real, trilhas de auditoria e exportação limpa em CSV e JSON em um clique.
 
-## 11 Profissões Modulares por `#tags`
+## 12 Profissões Modulares por `#tags`
 
 | Vertical | Principais Recursos |
 | :--- | :--- |
@@ -26,7 +26,8 @@
 | **PCP · Produção** | Ordens de Produção (`OPs`), OEE global, Planejado vs Realizado e Gargalos de Linha |
 | **PCM · Manutenção** | Ordens de Serviço (`OS`), Controle de Horímetros, Preventivas, MTBF, MTTR e Criticidade ABC |
 | **Controladoria & Financeiro** | Fluxo de Caixa ±90 dias, Lançamentos, Extrato e DRE por Centro de Custo (Capex/Opex/EAC) |
-| **Auditoria & Compliance** | Trilhas de Evidências (NBR 6118, RDC-50, CAR, SAP MM/CO, BDI e Fiscal) |
+| **Auditoria & Compliance** | Trilhas de Evidências (NBR 6118, RDC-50, CAR, SAP MM/CO, LGPD, BDI e Fiscal) |
+| **Jurídico & Legal Ops (`juridico-open`)** | Adaptação exclusiva de [`criptogus/juridico-open`](https://github.com/criptogus/juridico-open) (MIT · `ctresb/leis`): pesquisa legislativa com `path`/`commit`/`SHA-256`, 9 skills jurídicas, LGPD, Licitações 14.133, contratos, prazos e conector MCP read-only |
 | **Documentação & Filtros** | Busca instantânea, Filtros Combinados Multi-Área, Pareceres Versionados e Export CSV/JSON |
 | **Gestão Corporativa & PMO** | Portfólio, Equipes, FFive Intelligence (IA contextual), CRM FFive Flux e Painel Super-Admin |
 
