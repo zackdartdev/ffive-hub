@@ -1,39 +1,37 @@
 # FFive Hub
 
-[Entrar na plataforma](https://ffive-hub-app.vercel.app/) · [Conhecer o produto](https://ffive-hub.vercel.app/)
+[Open the workspace](https://ffive-hub-app.vercel.app/) · [Product overview](https://ffive-hub.vercel.app/)
 
-Uma ordem de serviço, uma medição de obra e um lançamento financeiro podem se referir ao mesmo projeto. Cada equipe precisa enxergar uma parte diferente desse trabalho. O FFive Hub organiza essas visões em 12 áreas e verifica o acesso no servidor.
+A service order, a construction milestone and a financial entry can all refer to the same project. Each team needs a different view. FFive Hub organizes those views into twelve modules and checks access on the server.
 
-## O que há neste repositório
+## Repository scope
 
-O [index.html](index.html) encaminha o navegador para a aplicação hospedada. O código Next.js e os serviços de autenticação são privados. Para conferir o destino sem fazer login, use o Git dentro desta pasta.
+[index.html](index.html) redirects visitors to the hosted application. The Next.js source and authentication services are private. Inspect the destination locally without signing in.
 
 ```sh
-# As duas formas de navegação devem apontar para a mesma aplicação
+# All three paths should point to the same application
 git grep -o -E 'https://[^"]+' -- index.html
 ```
 
-Ao alterar o endereço, confira o refresh do HTML, a chamada a `location.replace` e o link de contingência. Um teste com JavaScript desativado cobre o caminho que costuma passar despercebido.
+When changing the URL, check the HTML refresh, the call to `location.replace` and the fallback link. Test with JavaScript disabled to cover the alternate path.
 
-## Acesso e integrações
+## Access and integrations
 
-A aplicação distingue sessão inválida (401) de perfil sem permissão (403). O servidor valida credenciais com scrypt e assina a sessão com HMAC-SHA256. O cofre de dados usa AES-256-GCM.
+The application distinguishes an invalid session (401) from a user lacking the required role (403). The server uses scrypt for credentials, HMAC-SHA256 for session signatures and AES-256-GCM for the data vault.
 
-O painel SAP acompanha integrações OData/BAPI. No FFive Lex, a ferramenta MCP de pesquisa jurídica tem acesso somente para leitura.
+## Modules
 
-## Áreas de trabalho
-
-| Vertical | Principais Recursos |
-| :--- | :--- |
-| **Engenharia Civil** | Obras em 7–8 fases (Lista, Kanban, Gantt), Diário de Obra, Vistorias, Pendências e ART CREA |
-| **Arquitetura & Urbanismo** | Central de Plantas BIM/CAD (DWG/IFC), Compatibilização, Portal do Cliente e RRT CAU |
-| **Orçamento de Obras & Custos** | Composições SINAPI/TCPO, Simulador de BDI, Curva ABC e Medições Físico-Financeiras |
-| **Agronegócio & Fazendas** | Gestão Multi-Fazenda, Talhões, Safra (`sc/ha`), Custo/ha, Umidade do Solo, Silos e CAR |
-| **SAP & Integrações ERP** | Gateway OData/BAPI (`FI`, `CO`, `MM`, `PP`, `PM`, `SD`) + Conectores Open-Source (ERPNext, n8n, BI, MCP) |
-| **PCP · Produção** | Ordens de Produção (`OPs`), OEE global, Planejado vs Realizado e Gargalos de Linha |
-| **PCM · Manutenção** | Ordens de Serviço (`OS`), Controle de Horímetros, Preventivas, MTBF, MTTR e Criticidade ABC |
-| **Controladoria & Financeiro** | Fluxo de Caixa ±90 dias, Lançamentos, Extrato e DRE por Centro de Custo (Capex/Opex/EAC) |
-| **Auditoria & Compliance** | Trilhas de Evidências (NBR 6118, RDC-50, CAR, SAP MM/CO, LGPD, BDI e Fiscal) |
-| **Jurídico & Legal Ops (`FFive Lex`)** | Motor proprietário **FFive Lex** isolado no servidor: pesquisa legislativa com `path`/`commit`/`SHA-256`, 9 skills jurídicas, LGPD, Licitações 14.133, contratos, prazos e conector MCP read-only |
-| **Documentação & Filtros** | Busca instantânea, Filtros Combinados Multi-Área, Pareceres Versionados e Export CSV/JSON |
-| **Gestão Corporativa & PMO** | Portfólio, Equipes, FFive Intelligence (IA contextual), CRM FFive Flux e Painel Super-Admin |
+| Area | Workflow |
+| --- | --- |
+| Civil engineering | Track construction phases in lists, Kanban and Gantt views. Record site logs, inspections, outstanding work and ART documents. |
+| Architecture | Manage DWG and IFC plans, revisions, finishes, the client portal and RRT documents. |
+| Cost estimation | Compare SINAPI and TCPO costs, simulate BDI, run ABC analysis and track work against spending. |
+| Agriculture | Track farms, plots, yield, cost per hectare, soil moisture and CAR records. |
+| ERP integration | Monitor SAP OData and BAPI activity for FI, CO, MM, PP, PM and SD. Explore ERPNext, n8n, BI and MCP connectors. |
+| Production planning | Compare planned and actual production, monitor OEE and flag material shortages. |
+| Maintenance | Track service orders, runtime hours, preventive maintenance, MTBF, MTTR and asset criticality. |
+| Finance | Review cash flow over a 90-day horizon and compare budgeted, committed, actual and forecast costs by cost center. |
+| Audit | Trace evidence across projects, tax records, SAP transactions and data protection reviews. |
+| Legal operations | Search Brazilian legislation with FFive Lex, inspect source provenance and manage contracts and deadlines. The MCP search connector is read-only. |
+| Documentation | Filter by area, status and source. Version documents and export CSV or JSON. |
+| Project management | Review the portfolio, allocate teams and manage access through the admin panel. |
